@@ -1,0 +1,574 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fabian Anton | Portfolio</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">Fabian Anton</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navigation" aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navigation">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#education">Education</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projects">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#experience">Experience</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#skills">Skills</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#hobbies">Interests</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-7">
+                    <p class="hero-subtitle">Computer Science Student</p>
+                    <h1>Hi, I'm Fabian Anton</h1>
+                    <p class="hero-description">
+                        I am a fourth-year Computer Science student with an
+                        interest in software development, technology and
+                        problem solving.
+                    </p>
+
+                    <a href="#projects" class="btn btn-primary">
+                        View My Projects
+                    </a>
+
+                    <a href="#contact" class="btn btn-outline-dark">
+                        Contact Me
+                    </a>
+                </div>
+
+                <div class="col-md-5 text-center">
+                    <img src="images/profile.jpg" alt="Fabian Anton"
+                        class="img-fluid profile-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="about" class="section-padding">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+
+            <div class="row">
+                <div class="col-lg-8">
+                    <p>
+                        I am a fourth-year Computer Science student at TU Dublin.
+                        Throughout my degree, I have developed an interest in
+                        software development, databases and web applications.
+                    </p>
+
+                    <p>
+                        I enjoy working on practical projects that solve real-world
+                        problems. During my work placement at ESB Networks, I gained
+                        experience working in a professional environment and
+                        developing tools to improve existing processes.
+                    </p>
+
+                    <p>
+                        Outside of university, I have an interest in technology,
+                        machinery and the automotive industry.
+                    </p>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="card">
+                        <div class="card-body">
+                            <h5 class="card-title">Personal Details</h5>
+                            <p><strong>Location:</strong> Dublin, Ireland</p>
+                            <p><strong>Education:</strong> TU Dublin</p>
+                            <p><strong>Discipline:</strong> Computer Science</p>
+                            <p class="mb-0"><strong>Languages:</strong> English, Romanian</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="education" class="section-padding section-grey">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+
+            <h4>TU Dublin</h4>
+            <p>BSc (Honours) in Computer Science</p>
+
+            <div class="mb-4">
+                <label for="yearSelect" class="form-label">Select Academic Year</label>
+
+                <select id="yearSelect" class="form-select">
+                    <option value="1">Year 1</option>
+                    <option value="2">Year 2</option>
+                    <option value="3">Year 3</option>
+                    <option value="4">Year 4</option>
+                </select>
+            </div>
+
+            <div class="table-responsive">
+                <table class="table table-striped table-hover">
+                    <thead class="table-dark">
+                        <tr>
+                            <th>Module</th>
+                            <th>Grade</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="moduleTable">
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section-padding">
+        <div class="container">
+            <h2 class="section-title">My Projects</h2>
+
+            <div class="mb-4">
+                <button class="btn btn-primary filter-btn" data-year="all">All</button>
+                <button class="btn btn-outline-primary filter-btn" data-year="2">Year 2</button>
+                <button class="btn btn-outline-primary filter-btn" data-year="3">Year 3</button>
+                <button class="btn btn-outline-primary filter-btn" data-year="4">Year 4</button>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-md-6 col-lg-4 project" data-year="4">
+                    <div class="card h-100">
+                        <img src="images/programmesight.png" class="card-img-top" alt="ProgrammeSight">
+
+                        <div class="card-body">
+                            <h5 class="card-title">ProgrammeSight</h5>
+                            <p class="card-text">
+                                My final-year project, a web application for managing
+                                projects, tracking progress and visualising project data.
+                            </p>
+
+                            <span class="badge bg-secondary">Django</span>
+                            <span class="badge bg-secondary">Python</span>
+                            <span class="badge bg-secondary">PostgreSQL</span>
+                        </div>
+
+                        <div class="card-footer">Year 4</div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 project" data-year="4">
+                    <div class="card h-100">
+                        <img src="images/countryexplorer.png" class="card-img-top" alt="Country Explorer">
+
+                        <div class="card-body">
+                            <h5 class="card-title">Country Explorer</h5>
+                            <p class="card-text">
+                                A web application that retrieves country data from
+                                an API and allows users to search, filter and compare countries.
+                            </p>
+
+                            <span class="badge bg-secondary">C#</span>
+                            <span class="badge bg-secondary">Blazor</span>
+                            <span class="badge bg-secondary">REST API</span>
+                        </div>
+
+                        <div class="card-footer">Year 4</div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 project" data-year="3">
+                    <div class="card h-100">
+                        <img src="images/battleship.png" class="card-img-top" alt="Battleship">
+
+                        <div class="card-body">
+                            <h5 class="card-title">Multiplayer Battleship</h5>
+                            <p class="card-text">
+                                A multiplayer Battleship game developed as a team
+                                project using client-server architecture.
+                            </p>
+
+                            <span class="badge bg-secondary">Java</span>
+                            <span class="badge bg-secondary">Networking</span>
+                        </div>
+
+                        <div class="card-footer">Year 3</div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 project" data-year="2">
+                    <div class="card h-100">
+                        <img src="images/pokemon.png" class="card-img-top" alt="Pokemon Application">
+
+                        <div class="card-body">
+                            <h5 class="card-title">Pokémon Web Application</h5>
+                            <p class="card-text">
+                                A web application that retrieves and displays
+                                Pokémon information using an external API.
+                            </p>
+
+                            <span class="badge bg-secondary">React</span>
+                            <span class="badge bg-secondary">Django</span>
+                            <span class="badge bg-secondary">API</span>
+                        </div>
+
+                        <div class="card-footer">Year 2</div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="section-padding section-grey">
+        <div class="container">
+            <h2 class="section-title">Work Experience</h2>
+
+            <div class="card mb-4">
+                <div class="card-body">
+                    <h4>ESB Networks</h4>
+                    <h5>Programme Engineer - Work Placement</h5>
+                    <p class="text-muted">March 2026 - July 2026</p>
+
+                    <p>
+                        During my work placement at ESB Networks, I worked
+                        within the Network Programme Delivery team and gained
+                        experience in project management, data analysis and
+                        process improvement.
+                    </p>
+
+                    <h6>Responsibilities and Achievements</h6>
+
+                    <ul>
+                        <li>Assisted with monitoring project progress.</li>
+                        <li>Worked with project data and Excel spreadsheets.</li>
+                        <li>Developed an Excel tool to improve existing processes.</li>
+                        <li>Assisted with programme reporting and data management.</li>
+                        <li>Worked alongside engineers and project managers.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="card mb-4">
+                <div class="card-body">
+                    <h4>Carralea Construction</h4>
+                    <h5>Construction Operative / Site Assistant</h5>
+                    <p class="text-muted">Construction Industry</p>
+
+                    <p>
+                        Working in the construction industry has allowed me
+                        to develop practical skills and gain experience in
+                        different areas of construction. It has also improved
+                        my ability to solve problems and work as part of a team.
+                    </p>
+
+                    <h6>Responsibilities and Achievements</h6>
+
+                    <ul>
+                        <li>Assisted with groundworks, drainage and site preparation.</li>
+                        <li>Worked with construction tools and machinery.</li>
+                        <li>Assisted with concrete works and general construction tasks.</li>
+                        <li>Worked alongside different tradespeople.</li>
+                        <li>Maintained a safe and organised working environment.</li>
+                        <li>Developed practical problem-solving skills.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-body">
+                    <h4>Detail Express Ireland</h4>
+                    <h5>Founder & Automotive Detailer</h5>
+                    <p class="text-muted">Established in 2025</p>
+
+                    <p>
+                        I established my own automotive detailing business,
+                        providing detailing services for cars and commercial
+                        vehicles. Running the business allowed me to gain
+                        experience in customer service, business management
+                        and working independently.
+                    </p>
+
+                    <h6>Responsibilities and Achievements</h6>
+
+                    <ul>
+                        <li>Provided interior and exterior vehicle detailing services.</li>
+                        <li>Carried out vehicle polishing, waxing and valeting.</li>
+                        <li>Managed customer enquiries, bookings and quotations.</li>
+                        <li>Promoted the business through social media.</li>
+                        <li>Managed equipment, products and operating costs.</li>
+                        <li>Developed customer service and business management skills.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section-padding">
+        <div class="container">
+            <h2 class="section-title">Skills & Achievements</h2>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">Programming Languages</h5>
+
+                            <span class="badge bg-dark skill">Python</span>
+                            <span class="badge bg-dark skill">Java</span>
+                            <span class="badge bg-dark skill">C#</span>
+                            <span class="badge bg-dark skill">JavaScript</span>
+                            <span class="badge bg-dark skill">C</span>
+                            <span class="badge bg-dark skill">Haskell</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">Web Development</h5>
+
+                            <span class="badge bg-dark skill">HTML</span>
+                            <span class="badge bg-dark skill">CSS</span>
+                            <span class="badge bg-dark skill">Bootstrap</span>
+                            <span class="badge bg-dark skill">Django</span>
+                            <span class="badge bg-dark skill">React</span>
+                            <span class="badge bg-dark skill">Blazor</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">Databases</h5>
+
+                            <span class="badge bg-dark skill">SQL</span>
+                            <span class="badge bg-dark skill">PostgreSQL</span>
+                            <span class="badge bg-dark skill">SQLite</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">Tools & Technologies</h5>
+
+                            <span class="badge bg-dark skill">Git</span>
+                            <span class="badge bg-dark skill">GitHub</span>
+                            <span class="badge bg-dark skill">Docker</span>
+                            <span class="badge bg-dark skill">Tableau</span>
+                            <span class="badge bg-dark skill">Excel</span>
+                            <span class="badge bg-dark skill">VS Code</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">Professional Skills</h5>
+
+                            <span class="badge bg-dark skill">Teamwork</span>
+                            <span class="badge bg-dark skill">Problem Solving</span>
+                            <span class="badge bg-dark skill">Communication</span>
+                            <span class="badge bg-dark skill">Time Management</span>
+                            <span class="badge bg-dark skill">Business Management</span>
+                            <span class="badge bg-dark skill">Customer Service</span>
+                            <span class="badge bg-dark skill">Independent Working</span>
+                            <span class="badge bg-dark skill">Adaptability</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">Achievements</h5>
+
+                            <ul class="mb-0">
+                                <li>Completed an industry work placement.</li>
+                                <li>Developed a process improvement tool at ESB Networks.</li>
+                                <li>Completed multiple individual and team software projects.</li>
+                                <li>Established my own automotive detailing business.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="hobbies" class="section-padding section-grey">
+        <div class="container">
+            <h2 class="section-title">Hobbies & Interests</h2>
+
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5>Automotive</h5>
+                            <p>
+                                I have a strong interest in cars, vehicle
+                                maintenance, diagnostics and automotive technology.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5>Machinery & Engineering</h5>
+                            <p>
+                                I enjoy working with machinery, repairing equipment
+                                and understanding how mechanical systems work.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5>Technology</h5>
+                            <p>
+                                I enjoy exploring new technologies and developing
+                                software solutions for everyday problems.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section-padding">
+        <div class="container text-center">
+            <h2 class="section-title">Contact Me</h2>
+
+            <p>
+                If you would like to get in touch regarding employment
+                opportunities, projects or any other enquiries, feel free
+                to contact me.
+            </p>
+
+            <p><strong>Email:</strong> X00208768@mytudublin.ie</p>
+            <p><strong>Location:</strong> Dublin, Ireland</p>
+
+            <div class="contact-links">
+                <a href="https://github.com/FabianAnton" target="_blank"
+                rel="noopener noreferrer" class="btn btn-outline-dark">
+                    GitHub
+                </a>
+
+                <a href="https://www.linkedin.com/in/antonfabiannick/" target="_blank"
+                rel="noopener noreferrer" class="btn btn-outline-dark">
+                    LinkedIn
+                </a>
+
+                <button class="btn btn-primary" data-bs-toggle="modal"
+                        data-bs-target="#contactModal">
+                    Send a Message
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <div class="modal fade" id="contactModal" tabindex="-1"
+        aria-labelledby="contactModalTitle" aria-hidden="true">
+
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title" id="contactModalTitle">
+                        Send a Message
+                    </h5>
+
+                    <button type="button" class="btn-close"
+                            data-bs-dismiss="modal" aria-label="Close">
+                    </button>
+                </div>
+
+                <form id="contactForm">
+                    <div class="modal-body">
+
+                        <div class="mb-3">
+                            <label for="contactName" class="form-label">Name</label>
+                            <input type="text" class="form-control"
+                                id="contactName" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="contactEmail" class="form-label">Email</label>
+                            <input type="email" class="form-control"
+                                id="contactEmail" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="contactMessage" class="form-label">Message</label>
+                            <textarea class="form-control" id="contactMessage"
+                                    rows="5" required></textarea>
+                        </div>
+
+                    </div>
+
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary"
+                                data-bs-dismiss="modal">
+                            Cancel
+                        </button>
+
+                        <button type="submit" class="btn btn-primary">
+                            Send Message
+                        </button>
+                    </div>
+                </form>
+
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white text-center">
+        <div class="container">
+            <p>© 2026 Fabian Anton</p>
+            <p>Computer Science Portfolio</p>
+
+            <a href="documentation.html">Project Documentation</a>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

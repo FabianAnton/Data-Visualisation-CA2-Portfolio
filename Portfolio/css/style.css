@@ -1,0 +1,272 @@
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #212529;
+}
+
+.hero {
+    background-color: #f5f6f8;
+    padding: 100px 0;
+}
+
+.hero h1 {
+    font-size: 48px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero-subtitle {
+    color: #0d6efd;
+    font-weight: bold;
+}
+
+.hero-description {
+    font-size: 18px;
+    color: #555;
+    max-width: 550px;
+    margin-bottom: 25px;
+}
+
+.profile-image {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+@media (max-width: 767px) {
+    .hero {
+        padding: 60px 0;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .profile-image {
+        width: 220px;
+        height: 220px;
+        margin-top: 35px;
+    }
+}
+
+
+.section-padding {
+    padding: 70px 0;
+}
+
+.section-grey {
+    background-color: #f5f6f8;
+}
+
+.section-title {
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.card {
+    border-radius: 8px;
+}
+
+#yearSelect {
+    max-width: 250px;
+}
+
+@media (max-width: 767px) {
+    .section-padding {
+        padding: 45px 0;
+    }
+
+    .section-title {
+        font-size: 28px;
+    }
+
+    #about .card {
+        margin-top: 20px;
+    }
+}
+
+.project .card {
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.project .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.project .card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+.project .card-footer {
+    font-size: 14px;
+    color: #666;
+}
+
+.filter-btn {
+    margin-bottom: 5px;
+}
+
+
+#experience .card {
+    border-left: 4px solid #0d6efd;
+}
+
+#experience .card-body {
+    padding: 25px;
+}
+
+#experience li {
+    margin-bottom: 8px;
+}
+
+#skills .card-body {
+    padding: 25px;
+}
+
+.skill {
+    font-size: 13px;
+    font-weight: normal;
+    padding: 8px 12px;
+    margin: 3px 1px;
+}
+
+#hobbies .card-body {
+    padding: 25px;
+}
+
+#contact p {
+    max-width: 650px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.contact-links .btn {
+    margin: 5px;
+}
+
+footer {
+    padding: 30px 0;
+}
+
+footer p {
+    margin-bottom: 5px;
+}
+
+footer a {
+    color: #ffffff;
+}
+
+
+.navbar, footer {
+    background-color: #172b4d !important;
+}
+
+.navbar {
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    font-weight: bold;
+}
+
+.nav-link {
+    color: #e2e8f0;
+}
+
+.nav-link:hover {
+    color: white;
+}
+
+.hero {
+    background: linear-gradient(120deg, #f4f6f9, #e1e9f5);
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+}
+
+.hero h1 {
+    color: #172b4d;
+}
+
+.profile-image {
+    border: 6px solid white;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+.section-title {
+    color: #172b4d;
+    padding-bottom: 12px;
+    border-bottom: 3px solid #2563eb;
+    width: fit-content;
+}
+
+.section-grey {
+    background-color: #f4f6f9;
+}
+
+.card {
+    border: 1px solid #e0e5ec;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+}
+
+.card-title {
+    color: #172b4d;
+    font-weight: bold;
+}
+
+.btn {
+    border-radius: 6px;
+    padding: 10px 18px;
+}
+
+.btn-primary {
+    background-color: #2563eb;
+    border-color: #2563eb;
+}
+
+.skill {
+    background-color: #172b4d !important;
+}
+
+p {
+    line-height: 1.7;
+}
+
+footer a:hover {
+    color: #93c5fd;
+}
+
+/* Documentation Html css */
+
+main h2 {
+    color: #172b4d;
+    font-size: 26px;
+    margin-top: 35px;
+    margin-bottom: 20px;
+}
+
+main h5 {
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+main li {
+    margin-bottom: 10px;
+    line-height: 1.7;
+}
+
+main p {
+    line-height: 1.7;
+}
